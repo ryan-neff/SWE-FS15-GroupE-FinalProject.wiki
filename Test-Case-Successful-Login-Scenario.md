@@ -5,7 +5,7 @@
 * User credential information matches the database and user is redirected to myZou Security Request Form.
 
 
-**Test case attempts:**
+**Test attempts:**
 
 1. 
 
