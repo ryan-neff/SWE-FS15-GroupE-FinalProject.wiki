@@ -7,7 +7,7 @@
 * User is prompted with an error message to complete the required fields that were left empty.
 
 
-**Test case attempts:**
+**Test attempts:**
 
 1. 
 
