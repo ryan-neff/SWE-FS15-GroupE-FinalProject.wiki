@@ -7,7 +7,7 @@
 * User is prompted with successful submission message. User receives PDF file of form submission.
 
 
-**Test case attempts:**
+**Test attempts:**
 
 1. 
 
