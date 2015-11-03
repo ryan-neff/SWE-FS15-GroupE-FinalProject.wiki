@@ -5,7 +5,7 @@
 * Either paw print or password does not match, and user is prompted with error message to correct their credentials.
 
 
-**Test case attempts:**
+**Test attempts:**
 
 1. 
 
