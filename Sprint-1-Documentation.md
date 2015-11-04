@@ -45,7 +45,12 @@ Drafted test case scenarios:
 4. [Test Case - Incomplete Form Submission Attempt Scenario](https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/wiki/Test-Case---Incomplete-Form-Submission-Attempt-Scenario)
 5. [Test Case - Cross Site Scripting/SQL Injection Attack](https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/wiki/Test-Case-Cross-Site-Scripting-SQL-Injection-Attack)
 
-**Deployment:**
+**Deployment - Darryl/Ryan**
 
+* All branches merged into master branch and master branch was pushed to OpenShift.
+* User controller and models were created in Codeigniter.
+
+
+___________________________________________________________________________________________________________
 
 _Prototype Link:_ http://groupe-swefinal.rhcloud.com/
