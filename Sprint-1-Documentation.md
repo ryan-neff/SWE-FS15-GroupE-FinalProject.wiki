@@ -48,4 +48,4 @@ Drafted test case scenarios:
 **Deployment:**
 
 
-[_Prototype Link:_](http://groupe-swefinal.rhcloud.com/)
+_Prototype Link:_ http://groupe-swefinal.rhcloud.com/
