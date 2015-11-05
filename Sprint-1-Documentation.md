@@ -55,10 +55,16 @@ https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/6d435a29f4c2e3c
 
 
 
-**Controller - Configure Form Back End**
+**Controller - Form Logic**
 
-* Task - Accomplished By
-<githash>
+* Created User Controller and User Model to handle login and updating user data - Ryan
+
+/commit link/
+
+* /Task/ - /Accomplished By/
+
+/commit link/
+
 
 
 **Testing - Develop Prototype Tests**
