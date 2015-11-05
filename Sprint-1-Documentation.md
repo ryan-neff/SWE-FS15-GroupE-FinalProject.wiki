@@ -50,7 +50,6 @@ Drafted test case scenarios:
 * All branches merged into master branch and master branch was pushed to OpenShift.
 * User controller and models were created in Codeigniter.
 
-
 ___________________________________________________________________________________________________________
 
 _Prototype Link:_ http://groupe-swefinal.rhcloud.com/
