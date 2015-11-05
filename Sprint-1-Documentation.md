@@ -49,6 +49,10 @@ https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/b723ffda4d10721
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/6d435a29f4c2e3c6f0e65fa057817c35899c0f04
 
+* Build login page - Austin
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/36d87ebb7cdf44991d923ea087ba07fce1a45772
+
 * Host Full Form Skeleton on OpenShift - Darryl
 
 <githash?>
