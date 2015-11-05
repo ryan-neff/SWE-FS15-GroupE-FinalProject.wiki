@@ -59,15 +59,26 @@ https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/36d87ebb7cdf449
 
 
 
-**Controller - Form Logic**
+**Controller - Back End Form Logic**
+
 
 * Created User Controller and User Model to handle login and updating user data - Ryan
 
-/commit link/
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/902e8ec8bf7dc67a8fa5b3b137e495dde78b7d22
 
-* /Task/ - /Accomplished By/
 
-/commit link/
+* Added System Directory to Repository - Darryl
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/7ca7d079298301a25970d7cab5c9283454a329c6
+
+
+* Configure CodeIgniter Components in Repository - Darryl
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/abb556e49a2ba62988df4b671e28b1027ff3a066
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/6fa4abea35d197d2845b55c92166af21795100e0
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/20bb3d286d9532299023476e2b39b0260a6c50ed
 
 
 
