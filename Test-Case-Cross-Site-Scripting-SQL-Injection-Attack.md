@@ -4,7 +4,7 @@
 
 * User lands at login page.
 * User attempts to cross site script or inject SQL through login fields.
-* (next stop)
+* User receives error message that special characters are not allowed.
 
 **Test Attempts:**
 
