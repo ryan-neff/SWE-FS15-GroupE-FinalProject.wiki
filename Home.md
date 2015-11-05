@@ -1,7 +1,8 @@
-# Software Engineering FS-15
-# Group Project -- Team E
+## Software Engineering FS-15
+## Group Project -- Team E
 ### Project: MyZou Security Request Form
 
+**Team:** Austin Coleman, Zach Hill, Sami Holder, Darryl Lopez, Ryan Neff, Michael Sobelman
 
 **Summary:** 
 
