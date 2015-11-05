@@ -17,5 +17,8 @@ In order to streamline the process of requesting access to myZou security, we wi
 3. [Sprint 2](https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/wiki/Sprint-2-Documentation)
 
 
-link to [Google Drive](https://drive.google.com/drive/folders/0B2JmwD_qoI5nRWRZTFBzdWZySnM)   
-link to [Group-E Webpage](http://groupe-swefinal.rhcloud.com) hosted on Openshift
+**Important Links:**
+
+* [Google Drive](https://drive.google.com/drive/folders/0B2JmwD_qoI5nRWRZTFBzdWZySnM)
+   
+* [E-Team Webpage](http://groupe-swefinal.rhcloud.com)
