@@ -18,48 +18,60 @@ Meeting 2:
 
 ### Sprint 1 Milestone Targets
 
+
 **Model - Build Operational Database with Constraints and Seed Data**
 
 * Write creation DDL for tables with constraints - Michael
-<githash>
-* Add secure login table for hashed datas using SHA1 - Michael
-<githash>
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/7e1a1f89a82b10fce1c299064fbbb1f2d4d83418
+
 * Implement Database with seed data - Michael
-<githash>
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/51af117775d350aac9488a9fa80ec016bef6e77d
+
 
 
 **View - Create and Host User Interface Skeleton**
 
-* Build HTML outline of Security Request Form Page 1 - Sami
-<githash>
-* Build HTML outline of Security Request Form Page 2 - Zach
-<githash>
+* Build HTML outline of Security Request Form Page 1 & 2 - Sami
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/94acc1c948fddbb1e725ab54da798a7ec5778a35
+
 * Build HTML outline of Security Request Form Page 3 - Austin
-<githash>
-* Combine form pages into one full form to complete the UI skeleton - Zach
-<githash>
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/21c3a726a93bceac1420c1ab93da0622a0bf9269
+
+* Combine form pages into one full HTML form to complete the UI skeleton - Zach
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/b723ffda4d107216fb4eb1e9fe3ce08fda4adc94
+
+* Convert HTML form to PHP for Codeigniter compatibility - Austin
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/6d435a29f4c2e3c6f0e65fa057817c35899c0f04
+
 * Host Full Form Skeleton on OpenShift - Darryl
-<githash>
+
+<githash?>
 
 
-**Controller - Configure CodeIgniter Controllers**
 
-* Configure Codeigniter User Controller - Ryan
-<githash>
-* Configure Codeigniter Model Controller - Ryan
+**Controller - Configure Form Back End**
+
+* Task - Accomplished By
 <githash>
 
 
 **Testing - Develop Prototype Tests**
 
 * Draft test case scenarios - Zach
-<githash>
+
 
 
 **Deployment - Deploy Prototype**
 
 * Ensure all branches are merged into master and push master branch to OpenShift - Darryl
 <githash>
+
 
 ___________________________________________________________________________________________________________
 
