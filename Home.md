@@ -9,11 +9,11 @@ In order to streamline the process of requesting access to myZou security, we wi
  
 **Table of Contents:**
 
-1. Exercise 2
+1. [Exercise 2](https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/wiki/Exercise-2---Work-Assignments)
 
-2. Sprint 1
+2. [Sprint 1](https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/wiki/Sprint-1-Documentation)
 
-3. Sprint 2
+3. [Sprint 2](https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/wiki/Sprint-2-Documentation)
 
 
 link to [Google Drive](https://drive.google.com/drive/folders/0B2JmwD_qoI5nRWRZTFBzdWZySnM)   
