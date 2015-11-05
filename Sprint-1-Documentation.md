@@ -50,13 +50,13 @@ Meeting 2:
 <githash>
 
 
-**Develop Prototype Tests**
+**Testing - Develop Prototype Tests**
 
 * Draft test case scenarios - Zach
 <githash>
 
 
-**Deploy Prototype**
+**Deployment - Deploy Prototype**
 
 * Ensure all branches are merged into master and push master branch to OpenShift - Darryl
 <githash>
