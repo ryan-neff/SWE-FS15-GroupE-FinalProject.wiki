@@ -37,7 +37,7 @@ https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/d7f540f8865b101
 
 **Controller - Fully Configure CodeIgniter Controllers**
 
-* Connect User Interface to OpenShift Database - Ryan
+* Connect User Interface to OpenShift Database - Sami/Ryan
 
 /githash/
 
