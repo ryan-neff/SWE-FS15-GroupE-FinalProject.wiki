@@ -47,12 +47,12 @@ https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/d7f540f8865b101
 
 
 
-**Testing**
+### Testing
 
 * [Sprint 1 - Testing](https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/wiki/Sprint-1-Documentation#testing---develop-prototype-tests)
 
 
-**Deployment**
+### Deployment
 
 * [Sprint 1 - Deployment](https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/wiki/Sprint-1-Documentation#deployment---deploy-prototype)
 
