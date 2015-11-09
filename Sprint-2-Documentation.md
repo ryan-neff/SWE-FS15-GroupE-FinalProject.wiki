@@ -11,13 +11,13 @@ Meeting 1:
 
 **Sprint Backlog**
 
-* Complete Submission Model - Darryl/Ryan/Michael/Sami
-* Complete User Interface - Austin/Zach
+* Finish Configuring Submission Model - Sami/Darryl/Ryan/Michael
+* Finish Building User Interface - Austin/Zach
 
 ### Sprint 2 Milestone Targets
 
 
-**View - Complete User Interface**
+**View - Finish Building User Interface**
 
 * Build form login page - Austin
 
@@ -28,7 +28,7 @@ https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/d7f540f8865b101
 /commit link/
 
 
-**Controller + Model - Fully Configure Submission Model**
+**Controller + Model - Finish Configuring Submission Model**
 
 * Connect User Interface to OpenShift Database - Sami/Ryan
 
