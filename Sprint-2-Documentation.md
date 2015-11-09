@@ -11,17 +11,10 @@ Meeting 1:
 
 **Sprint Backlog**
 
-* User controllers still need to be made functional - Ryan
-* Submission model - Darryl
-* Form styling needs to be complete - Austin/Sami
+* Complete Submission Model - Darryl/Ryan/Michael/Sami
+* Complete User Interface - Austin/Zach
 
 ### Sprint 2 Milestone Targets
-
-**Model - Re-Initialize DML**
-
-* /Drill Down Task/ - Michael
-
-/githash/
 
 
 **View - Complete User Interface**
@@ -30,20 +23,24 @@ Meeting 1:
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/d7f540f8865b101a4459cfb453aae2dadb81f2f0
 
-* Finish User Interface Styling - Zach
+* Complete User Interface Styling - Zach
 
-/githash/
+/commit link/
 
 
-**Controller - Fully Configure CodeIgniter Controllers**
+**Controller + Model - Fully Configure Submission Model**
 
 * Connect User Interface to OpenShift Database - Sami/Ryan
 
-/githash/
+/commit link/
 
-* Write PHP Queries to Insert Form Submission to Database - Darryl 
+* Complete User Registration - Sami/Ryan
 
-/githash/
+/commit link/
+
+* Write PHP Queries to Insert Form Submission to Database - Darryl/Michael
+
+/commit link/
 
 
 
