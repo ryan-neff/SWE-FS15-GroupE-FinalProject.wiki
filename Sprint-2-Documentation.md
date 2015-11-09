@@ -7,7 +7,7 @@ Meeting 1:
 * Location : Student Center
 * Date: November 6, 2015
 * Time: 3 - 5pm
-* Attendees: Austin Coleman, Zach Hill, Darryl Lopez, Ryan Neff, Michael Sobelman
+* Attendees: Austin Coleman, Zach Hill, Sami Holder, Darryl Lopez, Ryan Neff, Michael Sobelman
 
 **Sprint Backlog**
 
