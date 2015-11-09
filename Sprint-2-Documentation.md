@@ -19,33 +19,42 @@ Meeting 1:
 
 **Model - Re-Initialize DML**
 
-* Drill Down Task - Assign Team Member
-<githash>
+* /Drill Down Task/ - Michael
+
+/githash/
 
 
-**View - Fully Style User Interface**
+**View - Complete User Interface**
 
-* Drill Down Task - Assign Team Member
-<githash>
+* Build form login page - Austin
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/d7f540f8865b101a4459cfb453aae2dadb81f2f0
+
+* Finish User Interface Styling - Zach
+
+/githash/
 
 
 **Controller - Fully Configure CodeIgniter Controllers**
 
 * Connect User Interface to OpenShift Database - Ryan
 
-<githash>
+/githash/
 
+* Write PHP Queries to Insert Form Submission to Database - Darryl 
+
+/githash/
 
 
 
 **Testing**
 
-* Sprint 1 Link
+* Sprint 1 Link to Testing Section - /link/
 
 
 **Deployment**
 
-* Sprint 1 Link
+* Sprint 1 Link to Deployment Section - /link/
 
 ___________________________________________________________________________________________________________
 
