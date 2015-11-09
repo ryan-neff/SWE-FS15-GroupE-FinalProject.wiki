@@ -82,7 +82,7 @@ https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/20bb3d286d95322
 
 
 
-**Testing - Develop Prototype Tests**
+### Testing - Develop Prototype Tests
 
 * Draft test case scenarios - Zach
 
@@ -95,12 +95,9 @@ _Test Case Links:_
 5. [Test Case - Cross Site Scripting/SQL Injection Attack](https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/wiki/Test-Case-Cross-Site-Scripting-SQL-Injection-Attack)
 
 
-**Deployment - Deploy Prototype**
+### Deployment - Deploy Prototype
 
 * Ensure all branches are merged into master and push master branch to OpenShift - Darryl
 <githash>
-
-
-___________________________________________________________________________________________________________
 
 _Prototype Link:_ http://groupe-swefinal.rhcloud.com/
