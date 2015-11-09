@@ -40,9 +40,15 @@ https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/d7f540f8865b101
 
 * Write PHP Queries to Insert Form Submission to Database - Darryl/Michael
 
-/commit link/
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/740fb3e0232c6ff9b8035966fabe0c3adafbf3a9
 
+* Complete Grabbing the Data from Post Submission - Michael/Darryl
 
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/92bc1c7ab36f7fa0f7799f5970fb31d1d941ecd9
+
+* Assign Checkboxes Correct Names and Values
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/5625ff7fab266ad8cc1c7fd0f583cb7b374f07b3
 
 ### Testing
 
