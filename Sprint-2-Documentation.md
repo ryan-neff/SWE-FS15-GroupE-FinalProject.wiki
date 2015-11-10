@@ -23,9 +23,13 @@ Meeting 1:
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/d7f540f8865b101a4459cfb453aae2dadb81f2f0
 
-* Complete User Interface Styling - Zach
+* Added IDs and CSS Classes to all Form and Login Fields - Zach
 
-/commit link/
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/533686ab852a0d635e15f4d06d92b6187dca83d9
+
+* Complete User Interface Styling - Austin
+
+/githash/
 
 
 **Controller + Model - Finish Configuring Submission Model**
@@ -42,13 +46,15 @@ https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/d7f540f8865b101
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/740fb3e0232c6ff9b8035966fabe0c3adafbf3a9
 
-* Complete Grabbing the Data from Post Submission - Michael/Darryl
+* Complete Grabbing the Data from Post Submission - Darryl/Michael
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/92bc1c7ab36f7fa0f7799f5970fb31d1d941ecd9
 
-* Assign Checkboxes Correct Names and Values
+* Assign Checkboxes Correct Names and Values - Darryl
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/5625ff7fab266ad8cc1c7fd0f583cb7b374f07b3
+
+
 
 ### Testing
 
