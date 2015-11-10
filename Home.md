@@ -2,7 +2,7 @@
 ## Group Project -- Team E
 ### Project: MyZou Security Request Form
 
-**Team:** Austin Coleman, Zach Hill, Sami Holder, Darryl Lopez, Ryan Neff, Michael Sobelman
+**Team:** Austin Coleman, Zach Hill (Point of Contact), Sami Holder, Darryl Lopez, Ryan Neff, Michael Sobelman
 
 **Summary:** 
 
