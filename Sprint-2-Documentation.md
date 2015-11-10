@@ -50,7 +50,7 @@ https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/740fb3e0232c6ff
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/92bc1c7ab36f7fa0f7799f5970fb31d1d941ecd9
 
-* Assign Checkboxes Correct Names and Values - Darryl
+* Assign Checkboxes Correct Names and Values for PHP connection - Darryl
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/5625ff7fab266ad8cc1c7fd0f583cb7b374f07b3
 
