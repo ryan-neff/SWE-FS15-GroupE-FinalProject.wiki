@@ -37,7 +37,7 @@ https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/533686ab852a0d6
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/bb3fa98f6dde207d1cd88b65e4017897e1c08eef
 
-* Style Registration Page and Relocate to Application Views Folder
+* Style Registration Page and Relocate to Application Views Folder - Zach
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/d29a9ebd30a460248eef275b92b004aa3a7b0a30
 
