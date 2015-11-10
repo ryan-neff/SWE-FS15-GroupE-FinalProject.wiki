@@ -33,9 +33,13 @@ https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/d7f540f8865b101
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/533686ab852a0d635e15f4d06d92b6187dca83d9
 
-* Complete User Interface Styling - Austin
+* Build Registration Page HTML - Austin
 
-/githash/
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/bb3fa98f6dde207d1cd88b65e4017897e1c08eef
+
+* Style Registration Page and Relocate to Application Views Folder
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/d29a9ebd30a460248eef275b92b004aa3a7b0a30
 
 
 **Controller + Model - Finish Configuring Submission Model**
