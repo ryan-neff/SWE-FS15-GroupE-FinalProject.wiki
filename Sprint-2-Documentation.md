@@ -9,6 +9,12 @@ Meeting 1:
 * Time: 3 - 5pm
 * Attendees: Austin Coleman, Zach Hill, Sami Holder, Darryl Lopez, Ryan Neff, Michael Sobelman
 
+Meeting 2:
+* Location: Lafferree Hall - W2003J
+* Date: November 10, 2015
+* Time: 2:45 - 
+* Attendees: Austin Coleman, Zach Hill, Sami Holder, Darryl Lopez, Ryan Neff, Michael Sobelman
+
 **Sprint Backlog**
 
 * Finish Configuring Submission Model - Sami/Darryl/Ryan/Michael
