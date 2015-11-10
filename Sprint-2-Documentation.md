@@ -25,15 +25,15 @@ Meeting 2:
 
 **View - Finish Building User Interface**
 
-* Build form login page - Austin
+* Build form login - Austin
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/d7f540f8865b101a4459cfb453aae2dadb81f2f0
 
-* Added IDs and CSS Classes to all Form and Login Fields - Zach
+* Added IDs and CSS Classes to all Form and Login Page Fields - Zach
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/533686ab852a0d635e15f4d06d92b6187dca83d9
 
-* Build Registration Page HTML - Austin
+* Build Registration HTML - Austin
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/bb3fa98f6dde207d1cd88b65e4017897e1c08eef
 
