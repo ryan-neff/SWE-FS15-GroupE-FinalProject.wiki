@@ -17,7 +17,7 @@ Meeting 2:
 
 **Sprint Backlog**
 
-* Finish Configuring Submission Model - Sami/Darryl/Ryan/Michael
+* Finish Configuring Submission Model & Login/Registration Logic - Sami/Darryl/Ryan/Michael
 * Finish Building User Interface - Austin/Zach
 
 ### Sprint 2 Milestone Targets
