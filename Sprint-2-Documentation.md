@@ -46,7 +46,7 @@ https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/d29a9ebd30a4602
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/daf9c0249eefef94df7fc8ec1ba7a443e12ccacc
 
 
-**Controller - Finish Configuring Submission Model & Login/Registration Logic**
+**Controller - Finish Configuring Submission, Logic, and Registration Logic**
 
 * Add functions to Insert Data from User Interface to OpenShift Database - Ryan
 
