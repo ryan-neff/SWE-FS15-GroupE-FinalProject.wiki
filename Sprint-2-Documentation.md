@@ -50,7 +50,7 @@ https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/daf9c0249eefef9
 
 * Connect User Interface to OpenShift Database - Sami/Ryan
 
-/commit link/
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/95692088fc0dc4cf47a52b91cb49b10ba6148299
 
 * Create Functions to Check Registration and Login - Sami
 
