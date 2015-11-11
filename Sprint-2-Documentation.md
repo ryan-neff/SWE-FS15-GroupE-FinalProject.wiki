@@ -41,16 +41,20 @@ https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/bb3fa98f6dde207
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/d29a9ebd30a460248eef275b92b004aa3a7b0a30
 
+* Merge Registration Page with Login Page - Zach
 
-**Controller + Model - Finish Configuring Submission Model**
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/daf9c0249eefef94df7fc8ec1ba7a443e12ccacc
+
+
+**Controller - Finish Configuring Submission Model & Login/Registration Logic**
 
 * Connect User Interface to OpenShift Database - Sami/Ryan
 
 /commit link/
 
-* Complete User Registration - Sami/Ryan
+* Create Functions to Check Registration and Login - Sami
 
-/commit link/
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/5ee0d27ad16603c244721160a1c6871c594411ac
 
 * Write PHP Queries to Insert Form Submission to Database - Darryl/Michael
 
@@ -63,7 +67,6 @@ https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/92bc1c7ab36f7fa
 * Assign Checkboxes Correct Names and Values for PHP connection - Darryl
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/5625ff7fab266ad8cc1c7fd0f583cb7b374f07b3
-
 
 
 ### Testing
