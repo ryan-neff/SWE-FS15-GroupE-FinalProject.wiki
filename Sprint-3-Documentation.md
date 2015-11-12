@@ -28,7 +28,7 @@ Meeting 1:
 /githash/
 
 
-**Controller/Model - Get Submission, Login, and Registration Logic Fully Functional**
+**Controller/Model - Get Submission, Login, and Registration Logic Fully Functional and Secure**
 
 * /Drill Down Task/ - /assigned to/
 
