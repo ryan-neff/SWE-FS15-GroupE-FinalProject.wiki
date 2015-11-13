@@ -19,14 +19,17 @@ Meeting 1:
 
 **View - Finish Building User Interface**
 
-* Ditch Bootstrap Stylesheet and Mimic CSS on User Interface - Zach
+* Apply Centering to Request Form - Zach
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/8a6366ff9539edd93844912f4e42c12ab7b529ed
+
+* Signatures
 
 /githash/
 
-* Apply Mimicked CSS to Remaining User Interface Elements - Austin
+* Write and Implement Script to Select or Unselect All Admissions Access
 
 /githash/
-
 
 **Controller/Model - Get Submission, Login, and Registration Logic Fully Functional and Secure**
 
