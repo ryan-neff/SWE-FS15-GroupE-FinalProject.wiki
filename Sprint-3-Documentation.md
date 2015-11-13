@@ -27,9 +27,9 @@ https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/8a6366ff9539edd
 
 /githash/
 
-* Write and Implement Script to Select or Unselect All Admissions Access
+* Write and Implement Script to Select or Unselect All Admissions Access - Zach
 
-/githash/
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/01be0e1bdb71500f455f11b9fe0efc9f6aacc41a
 
 **Controller/Model - Get Submission, Login, and Registration Logic Fully Functional and Secure**
 
