@@ -23,15 +23,44 @@ Meeting 1:
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/8a6366ff9539edd93844912f4e42c12ab7b529ed
 
-* Signatures
+* Update Registration Form to Include More Information - Austin
 
-/githash/
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/db5bec8bc452f3f09dcbf0dc50cb8a26efaa97d6
 
 * Write and Implement Script to Select or Unselect All Admissions Access - Zach
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/01be0e1bdb71500f455f11b9fe0efc9f6aacc41a
 
+* Added Email to Registration Form - Austin
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/797a86b3420ec561414c1a9136cb18eec2772e52
+
+
 **Controller/Model - Get Submission, Login, and Registration Logic Fully Functional and Secure**
+
+* Configure Database file for Local and Openshift DB Usage - Darryl
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/41dadccf543b388aca49631f3d424511b9e389f6
+
+* Updated Form Tag for Request Form Submission - Darryl
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/4a1c0cd5d23a39dd850fc192107738e988e27f9a
+
+* Rename model to lowercase for compatibility with controllers - Michael
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/440247ce3ec415d0ddece43a40b228fa91d56901
+
+* Added Registration Validation - Sami
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/c0c08388a4791c3f264448d8c9aaa507bbe499b0
+
+* Updated User and UserModel Controllers for Authentication - Ryan
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/2e864d2d3833a5b33ab4766b487d5c216d890d48
+
+* /Drill Down Task/ - /assigned to/
+
+/githash/
 
 * /Drill Down Task/ - /assigned to/
 
