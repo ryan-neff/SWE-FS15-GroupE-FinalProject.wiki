@@ -16,6 +16,7 @@ In order to streamline the process of requesting access to myZou security, we wi
 
 3. [Sprint 2](https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/wiki/Sprint-2-Documentation)
 
+3. [Sprint 3](https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/wiki/Sprint-3-Documentation)
 
 **Important Links:**
 
