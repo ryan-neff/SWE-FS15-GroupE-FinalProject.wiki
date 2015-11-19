@@ -60,7 +60,7 @@ https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/440247ce3ec415d
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/c0c08388a4791c3f264448d8c9aaa507bbe499b0
 
-* Updated User and UserModel Controllers for Authentication - Ryan
+* Updated User and UserModel Controllers for Authentication - Sami/Ryan
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/2e864d2d3833a5b33ab4766b487d5c216d890d48
 
@@ -68,9 +68,9 @@ https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/2e864d2d3833a5b
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/51f6efcdcf955b6abfa63c85a5be085779592bf7
 
-* /Drill Down Task/ - /assigned to/
+* Updated User Controller for Successful Registration - Sami/Ryan
 
-/githash/
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/b4a2901896090334e0f09313e324491c5ac68f46
 
 ### Testing
 
