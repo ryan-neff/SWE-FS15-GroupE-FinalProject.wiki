@@ -9,6 +9,12 @@ Meeting 1:
 * Time: 3 - 5pm
 * Attendees: Austin Coleman, Zach Hill, Sami Holder, Darryl Lopez, Michael Sobelman
 
+Meeting 2:
+* Location : Engineering Library
+* Date: November 19, 2015
+* Time: 3 - 5pm
+* Attendees: Austin Coleman, Zach Hill, Sami Holder, Darryl Lopez, Michael Sobelman
+
 **Sprint Backlog**
 
 * Successfully Connect Login/Registration to Database - Sami/Darryl/Ryan/Michael
