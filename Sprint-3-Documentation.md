@@ -7,13 +7,13 @@ Meeting 1:
 * Location : iTap
 * Date: November 12, 2015
 * Time: 3 - 5pm
-* Attendees: Austin Coleman, Zach Hill, Sami Holder, Darryl Lopez, Michael Sobelman
+* Attendees: Austin Coleman, Zach Hill, Sami Holder, Darryl Lopez, Ryan Neff, Michael Sobelman
 
 Meeting 2:
 * Location : Engineering Library
 * Date: November 19, 2015
 * Time: 3 - 5pm
-* Attendees: Austin Coleman, Zach Hill, Sami Holder, Darryl Lopez, Michael Sobelman
+* Attendees: Austin Coleman, Zach Hill, Sami Holder, Darryl Lopez, Ryan Neff, Michael Sobelman
 
 **Sprint Backlog**
 
