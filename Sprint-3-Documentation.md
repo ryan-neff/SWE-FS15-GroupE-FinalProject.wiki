@@ -41,6 +41,14 @@ https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/01be0e1bdb71500
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/797a86b3420ec561414c1a9136cb18eec2772e52
 
+* Reformatted Login Page to Keep Login Fields at Top of Page - Zach
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/831181d573eb1b482bc076ce223733af511f45b5
+
+* Created Home Page for Users to Land Upon Login or Registration Before Beginning Request Form - Zach
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/2a15839e2de04243e0a9bf42fcabd22a8ccee6ba
+
 
 **Controller/Model - Get Submission, Login, and Registration Logic Fully Functional and Secure**
 
