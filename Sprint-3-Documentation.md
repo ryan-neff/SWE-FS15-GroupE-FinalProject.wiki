@@ -49,6 +49,10 @@ https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/831181d573eb1b4
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/2a15839e2de04243e0a9bf42fcabd22a8ccee6ba
 
+* Built Receipt Page to Land Upon Successful Security Request - Zach
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/03acf5e05da5e56a47107977989b15b36b98a89b
+
 
 **Controller/Model - Get Submission, Login, and Registration Logic Fully Functional and Secure**
 
