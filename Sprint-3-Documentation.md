@@ -80,6 +80,11 @@ https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/51f6efcdcf955b6
 
 https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/b4a2901896090334e0f09313e324491c5ac68f46
 
+* Updated Form Controller to Lead to Receipt Page - Darryl
+
+https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/commit/c1720796a3fd8982d8291660aa214d5f815fb411
+
+
 ### Testing
 
 * [Sprint 1 - Testing](https://github.com/ryan-neff/SWE-FS15-GroupE-FinalProject/wiki/Sprint-1-Documentation#testing---develop-prototype-tests)
